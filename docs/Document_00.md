@@ -70,25 +70,25 @@ The architecture must support new pieces, abilities, encounters, regions, game m
 
 The main campaign follows this progression:
 
-## 1. Prepare an army.
+1. Prepare an army.
 
-## 2. Enter a branching encounter map.
+2. Enter a branching encounter map.
 
-## 3. Choose an encounter.
+3. Choose an encounter.
 
-## 4. Play a chess match or complete a special challenge.
+4. Play a chess match or complete a special challenge.
 
-## 5. Receive rewards.
+5. Receive rewards.
 
-## 6. Acquire, replace, upgrade, or evolve pieces.
+6. Acquire, replace, upgrade, or evolve pieces.
 
-## 7. Prepare for increasingly difficult opponents.
+7. Prepare for increasingly difficult opponents.
 
-## 8. Defeat regional bosses.
+8. Defeat regional bosses.
 
-## 9. Progress through the campaign.
+9. Progress through the campaign.
 
-## 10. Complete the final region and defeat the ultimate boss.
+10. Complete the final region and defeat the ultimate boss.
 
 The player also earns permanent progression that carries into future campaigns.
 
@@ -167,13 +167,13 @@ Bosses have unique strategies and signature mechanics.
 
 The campaign contains four themed regions:
 
-## 1. The Forsaken Kingdom.
+1. The Forsaken Kingdom.
 
-## 2. The Ashen Wilds.
+2. The Ashen Wilds.
 
-## 3. The Hollow Depths.
+3. The Hollow Depths.
 
-## 4. The Obsidian Citadel.
+4. The Obsidian Citadel.
 
 Each region has its own environments, encounters, enemies, rewards, and regional boss.
 
@@ -227,11 +227,11 @@ Piece Unlocking
 
 Three acquisition methods:
 
-## 1. Discoveries during runs.
+1. Discoveries during runs.
 
-## 2. Permanent currency purchases.
+2. Permanent currency purchases.
 
-## 3. Achievements and special boss victories.
+3. Achievements and special boss victories.
 
 Currency
 
@@ -335,7 +335,20 @@ Visual quality is a major project priority. Placeholder assets must not become t
 
 The initial technical recommendations are:
 
-Area| Technology Frontend| React Language| TypeScript 3D engine| Babylon.js Modeling| Blender Asset format| GLB / glTF Chess engine| Custom TypeScript Backend| Supabase Database| PostgreSQL Hosting| Vercel Version control| GitHub Unit testing| Vitest Browser testing| Playwright
+| Area | Technology |
+|---|---|
+| Frontend | React |
+| Language | TypeScript |
+| 3D engine | Babylon.js |
+| Modeling | Blender |
+| Asset format | GLB / glTF |
+| Chess engine | Custom TypeScript |
+| Backend | Supabase |
+| Database | PostgreSQL |
+| Hosting | Vercel |
+| Version control | GitHub |
+| Unit testing | Vitest |
+| Browser testing | Playwright |
 
 These selections will be validated during technical prototyping.
 
@@ -357,21 +370,21 @@ Claude will handle the majority of implementation.
 
 The development workflow:
 
-## 1. Establish requirements.
+1. Establish requirements.
 
-## 2. Design architecture.
+2. Design architecture.
 
-## 3. Implement one system at a time.
+3. Implement one system at a time.
 
-## 4. Write automated tests.
+4. Write automated tests.
 
-## 5. Test the game visually and mechanically.
+5. Test the game visually and mechanically.
 
-## 6. Review and refine.
+6. Review and refine.
 
-## 7. Integrate completed systems.
+7. Integrate completed systems.
 
-## 8. Deploy working milestones.
+8. Deploy working milestones.
 
 Development must prioritize quality and stability over rushing to add features.
 
