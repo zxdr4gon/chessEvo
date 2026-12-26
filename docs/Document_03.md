@@ -240,7 +240,15 @@ Boss mechanics must still obey the shared game rules unless an explicitly docume
 
 The campaign uses a hybrid reward system.
 
-Encounter| Reward structure Battle| Choose 1 of 3 Treasure| Randomized reward Challenge| Objective-based reward Recovery| Restoration or repair Elite| Guaranteed rare reward + choice Forge| Select a modification Boss| Guaranteed major reward
+| Encounter | Reward structure |
+|---|---|
+| Battle | Choose 1 of 3 |
+| Treasure | Randomized reward |
+| Challenge | Objective-based reward |
+| Recovery | Restoration or repair |
+| Elite | Guaranteed rare reward + choice |
+| Forge | Select a modification |
+| Boss | Guaranteed major reward |
 
 Reward quality should generally improve as players progress through regions.
 
@@ -297,7 +305,17 @@ It should not make early campaign content trivial simply because a player has pl
 
 Reward Persistence
 
-Reward or progress| Persists after regional failure? Essence| Yes Permanent piece unlocks| Yes Collection progress| Yes Achievements| Yes Completed regions| Yes Gold earned during current region| No Temporary upgrades from current region| No Current-region relic changes| No Army and relic state at region entry| Restored
+| Reward or progress | Persists after regional failure? |
+|---|---|
+| Essence | Yes |
+| Permanent piece unlocks | Yes |
+| Collection progress | Yes |
+| Achievements | Yes |
+| Completed regions | Yes |
+| Gold earned during current region | No |
+| Temporary upgrades from current region | No |
+| Current-region relic changes | No |
+| Army and relic state at region entry | Restored |
 
 ## 11. Piece Acquisition During Campaign
 
