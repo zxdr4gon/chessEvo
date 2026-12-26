@@ -629,9 +629,9 @@ Item| Status Exact active ability action economy| PROVISIONAL Ability resolution
 
 Special boss rule exceptions| NOT DESIGNED Custom board dimensions and topology| NOT DESIGNED Full draw-condition configuration| PROVISIONAL Exact multiplayer timing and synchronization| NOT DESIGNED
 
-Important campaign clarification
+Campaign source of truth
 
-The previous campaign proposal contains two interpretations of lives and run length: three lives per campaign segment versus three lives per region. This must be reconciled in the campaign specification before implementation.
+The campaign structure and lives system are resolved in Document 03 — Campaign & Progression. A full campaign contains four regions; each region is a separate regional run of 8–10 encounters, including its regional boss, and begins with three lives. Regional failure restarts the current region while previously completed regions remain complete. Document 03 governs campaign progression; this document governs chess rules and encounter-level rule resolution.
 
 ---
 
