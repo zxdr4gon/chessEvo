@@ -161,7 +161,14 @@ The standard campaign preserves traditional chess rules.
 
 The initial traditional pieces are:
 
-Piece| Movement King| One square in any direction Queen| Any number of unobstructed squares horizontally, vertically, or diagonally Rook| Any number of unobstructed horizontal or vertical squares Bishop| Any number of unobstructed diagonal squares Knight| L-shaped movement; may jump over other pieces Pawn| Forward movement, diagonal captures, initial two-square movement, promotion
+| Piece | Movement |
+|---|---|
+| King | One square in any direction |
+| Queen | Any number of unobstructed squares horizontally, vertically, or diagonally |
+| Rook | Any number of unobstructed horizontal or vertical squares |
+| Bishop | Any number of unobstructed diagonal squares |
+| Knight | L-shaped movement; may jump over other pieces |
+| Pawn | Forward movement, diagonal captures, initial two-square movement, promotion |
 
 5.2 Captures
 
@@ -360,7 +367,21 @@ Every active ability must define:
 
 Every ability must have:
 
-Field| Requirement ID| Unique identifier Name| Display name Description| Player-facing explanation Activation type| Passive, triggered, or active Trigger| Exact activation condition Target| Valid target types Range| Valid distance or area Duration| How long the effect lasts Cooldown| Time or turns before reuse Usage limit| Maximum activations Action cost| What the ability consumes Restrictions| Conditions preventing use Resolution| Exact effect on game state
+| Field | Requirement |
+|---|---|
+| ID | Unique identifier |
+| Name | Display name |
+| Description | Player-facing explanation |
+| Activation type | Passive, triggered, or active |
+| Trigger | Exact activation condition |
+| Target | Valid target types |
+| Range | Valid distance or area |
+| Duration | How long the effect lasts |
+| Cooldown | Time or turns before reuse |
+| Usage limit | Maximum activations |
+| Action cost | What the ability consumes |
+| Restrictions | Conditions preventing use |
+| Resolution | Exact effect on game state |
 
 7.5 Ability Restrictions
 
@@ -633,7 +654,10 @@ The following details still require dedicated design and playtesting.
 | Custom movement schema | PROVISIONAL |
 | Alternative promotion pool | PROVISIONAL |
 
-Special boss rule exceptions| NOT DESIGNED Custom board dimensions and topology| NOT DESIGNED Full draw-condition configuration| PROVISIONAL Exact multiplayer timing and synchronization| NOT DESIGNED
+| Special boss rule exceptions | NOT DESIGNED |
+| Custom board dimensions and topology | NOT DESIGNED |
+| Full draw-condition configuration | PROVISIONAL |
+| Exact multiplayer timing and synchronization | NOT DESIGNED |
 
 Campaign source of truth
 
