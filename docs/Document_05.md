@@ -34,16 +34,16 @@ It should not directly copy another game's characters, environments, or assets.
 
 Visual principles
 
-## 1. Distinct silhouettes: Every piece must be recognizable from the normal gameplay camera.
+1. Distinct silhouettes: Every piece must be recognizable from the normal gameplay camera.
 
-## 2. Material quality: Stone, metal, wood, crystal, and magical materials should look convincing.
+2. Material quality: Stone, metal, wood, crystal, and magical materials should look convincing.
 
-## 3. Controlled detail: Models should have intricate details without becoming visually confusing.
+3. Controlled detail: Models should have intricate details without becoming visually confusing.
 
 ## 4. Atmospheric lighting: Lighting should establish mood without hiding important gameplay
 information.
 
-## 5. Consistent design: All assets must feel like they belong to the same world.
+5. Consistent design: All assets must feel like they belong to the same world.
 
 ## 6. Gameplay readability: Visual effects must never obscure legal moves, attacks, or board
 positions.
@@ -327,15 +327,15 @@ Evolution should feel meaningful.
 
 Potential presentation:
 
-## 1. The piece is highlighted.
+1. The piece is highlighted.
 
-## 2. Magical energy gathers around it.
+2. Magical energy gathers around it.
 
-## 3. Its appearance changes.
+3. Its appearance changes.
 
-## 4. The evolved model is revealed.
+4. The evolved model is revealed.
 
-## 5. The new ability or movement is displayed.
+5. The new ability or movement is displayed.
 
 The animation should be impressive without being excessively long.
 
@@ -486,25 +486,25 @@ Recommended tools
 
 Asset workflow
 
-## 1. Establish the visual design.
+1. Establish the visual design.
 
-## 2. Create or source a high-quality base asset.
+2. Create or source a high-quality base asset.
 
-## 3. Refine geometry and materials.
+3. Refine geometry and materials.
 
-## 4. Optimize the model.
+4. Optimize the model.
 
-## 5. Create necessary animations.
+5. Create necessary animations.
 
-## 6. Export to GLB/glTF.
+6. Export to GLB/glTF.
 
-## 7. Import into the game.
+7. Import into the game.
 
-## 8. Test at actual gameplay camera distance.
+8. Test at actual gameplay camera distance.
 
-## 9. Verify performance.
+9. Verify performance.
 
-## 10. Approve the asset before adding it to the production roster.
+10. Approve the asset before adding it to the production roster.
 
 Asset consistency
 
@@ -579,33 +579,49 @@ The game should provide sensible graphics defaults based on device capability.
 
 Claude must:
 
-## 1. Establish the 3D scene and visual style before producing large amounts of content.
+1. Establish the 3D scene and visual style before producing large amounts of content.
 
-## 2. Use a consistent asset pipeline.
+2. Use a consistent asset pipeline.
 
-## 3. Separate models, materials, animations, and gameplay logic.
+3. Separate models, materials, animations, and gameplay logic.
 
-## 4. Support GLB/glTF assets.
+4. Support GLB/glTF assets.
 
-## 5. Use optimized lighting and rendering.
+5. Use optimized lighting and rendering.
 
-## 6. Create reusable animation and visual-effect systems.
+6. Create reusable animation and visual-effect systems.
 
-## 7. Make graphics quality configurable.
+7. Make graphics quality configurable.
 
-## 8. Maintain clear gameplay readability.
+8. Maintain clear gameplay readability.
 
-## 9. Avoid placeholder-looking assets in approved production scenes.
+9. Avoid placeholder-looking assets in approved production scenes.
 
-## 10. Test models from the actual gameplay camera.
+10. Test models from the actual gameplay camera.
 
-## 11. Document external asset licenses and attribution requirements.
+11. Document external asset licenses and attribution requirements.
 
-## 12. Never assume an AI-generated asset is production-ready without review.
+12. Never assume an AI-generated asset is production-ready without review.
 
 ## 18. Open Design Items
 
-Item| Status Dark-fantasy art direction| FINAL Stylized realism| FINAL 3D presentation| FINAL Four regional visual identities| FINAL Hybrid camera approach| FINAL Handcrafted-looking piece design| FINAL GLB/glTF asset pipeline| PROVISIONAL Exact faction designs| NOT DESIGNED Final piece model designs| NOT DESIGNED Exact board materials and geometry| PROVISIONAL Animation specifications| PROVISIONAL Music composition and sound library| NOT DESIGNED Polygon and texture budgets| NOT DESIGNED Graphics quality presets| PROVISIONAL Final font selection| NOT DESIGNED
+| Item | Status |
+|---|---|
+| Dark-fantasy art direction | FINAL |
+| Stylized realism | FINAL |
+| 3D presentation | FINAL |
+| Four regional visual identities | FINAL |
+| Hybrid camera approach | FINAL |
+| Handcrafted-looking piece design | FINAL |
+| GLB/glTF asset pipeline | PROVISIONAL |
+| Exact faction designs | NOT DESIGNED |
+| Final piece model designs | NOT DESIGNED |
+| Exact board materials and geometry | PROVISIONAL |
+| Animation specifications | PROVISIONAL |
+| Music composition and sound library | NOT DESIGNED |
+| Polygon and texture budgets | NOT DESIGNED |
+| Graphics quality presets | PROVISIONAL |
+| Final font selection | NOT DESIGNED |
 
 ---
 
