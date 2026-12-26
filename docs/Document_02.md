@@ -36,21 +36,21 @@ Every original piece should have a recognizable identity and a reason to exist.
 
 The following principles apply:
 
-## 1. Every piece must offer a distinct strategic purpose.
+1. Every piece must offer a distinct strategic purpose.
 
-## 2. Rarity does not automatically determine usefulness.
+2. Rarity does not automatically determine usefulness.
 
-## 3. Strong pieces must have weaknesses and counterplay.
+3. Strong pieces must have weaknesses and counterplay.
 
-## 4. Evolution should create meaningful choices.
+4. Evolution should create meaningful choices.
 
-## 5. Pieces should complement different army compositions.
+5. Pieces should complement different army compositions.
 
-## 6. No single piece should become mandatory for competitive play.
+6. No single piece should become mandatory for competitive play.
 
-## 7. Original pieces must respect the central chess rules engine.
+7. Original pieces must respect the central chess rules engine.
 
-## 8. Visual identity should communicate a piece's strategic identity.
+8. Visual identity should communicate a piece's strategic identity.
 
 A Common piece can remain useful throughout the game, while a Legendary piece may be powerful only in particular situations.
 
