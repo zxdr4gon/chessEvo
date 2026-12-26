@@ -16,19 +16,19 @@ The game should feel like a premium dark-fantasy strategy experience rather than
 
 ## 2. UX Design Principles
 
-## 1. Clarity first: Players must understand legal moves, abilities, effects, and consequences.
+1. Clarity first: Players must understand legal moves, abilities, effects, and consequences.
 
 ## 2. Atmosphere without clutter: The interface should reinforce the dark-fantasy setting without
 obstructing gameplay.
 
-## 3. Fast navigation: Common actions should require minimal clicks.
+3. Fast navigation: Common actions should require minimal clicks.
 
 ## 4. Player control: Players can inspect pieces, understand abilities, and review important
 information.
 
-## 5. Consistency: Similar actions should behave consistently across menus and encounters.
+5. Consistency: Similar actions should behave consistently across menus and encounters.
 
-## 6. Responsive design: The game must work on desktop, tablet, and mobile.
+6. Responsive design: The game must work on desktop, tablet, and mobile.
 
 ## 7. Information on demand: Advanced details should be available without overwhelming new
 players.
@@ -169,15 +169,15 @@ Do not rely on color alone. Use shapes, outlines, icons, animation, and other vi
 
 When an ability is available:
 
-## 1. Display its availability and relevant restrictions.
+1. Display its availability and relevant restrictions.
 
-## 2. Allow the player to inspect its description.
+2. Allow the player to inspect its description.
 
-## 3. Show valid targets or affected squares when appropriate.
+3. Show valid targets or affected squares when appropriate.
 
-## 4. Explain the action cost before activation.
+4. Explain the action cost before activation.
 
-## 5. Clearly communicate the result.
+5. Clearly communicate the result.
 
 The interface must not suggest an ability can be used when its conditions are not satisfied.
 
@@ -384,21 +384,21 @@ New players should learn the game progressively.
 
 The tutorial should cover:
 
-## 1. Basic chess movement and controls.
+1. Basic chess movement and controls.
 
-## 2. Captures, check, and checkmate.
+2. Captures, check, and checkmate.
 
-## 3. Selecting and inspecting pieces.
+3. Selecting and inspecting pieces.
 
-## 4. Special pieces and their movement.
+4. Special pieces and their movement.
 
-## 5. Passive, triggered, and active abilities.
+5. Passive, triggered, and active abilities.
 
-## 6. Campaign encounters and rewards.
+6. Campaign encounters and rewards.
 
-## 7. Piece experience and evolution.
+7. Piece experience and evolution.
 
-## 8. Regional lives and progression.
+8. Regional lives and progression.
 
 Tutorials should be interactive where possible.
 
@@ -548,29 +548,29 @@ These priorities are implementation guidance, not permission to remove previousl
 
 The interface is acceptable when:
 
-## 1. A new player can begin a campaign without external instructions.
+1. A new player can begin a campaign without external instructions.
 
-## 2. Players can identify legal moves and captures.
+2. Players can identify legal moves and captures.
 
-## 3. Every piece's movement and abilities can be inspected.
+3. Every piece's movement and abilities can be inspected.
 
-## 4. Ability costs and restrictions are clear.
+4. Ability costs and restrictions are clear.
 
-## 5. Players understand their lives, currency, rewards, and progression.
+5. Players understand their lives, currency, rewards, and progression.
 
-## 6. Important decisions show their consequences before confirmation.
+6. Important decisions show their consequences before confirmation.
 
-## 7. Players can navigate the campaign without losing context.
+7. Players can navigate the campaign without losing context.
 
-## 8. Desktop controls are reliable.
+8. Desktop controls are reliable.
 
-## 9. Touch controls are usable on supported mobile devices.
+9. Touch controls are usable on supported mobile devices.
 
-## 10. Accessibility settings work as described.
+10. Accessibility settings work as described.
 
-## 11. The UI does not obstruct important board information.
+11. The UI does not obstruct important board information.
 
-## 12. The overall presentation matches the Art & Audio Bible.
+12. The overall presentation matches the Art & Audio Bible.
 
 ## 15. Implementation Requirements for Claude
 
@@ -590,7 +590,17 @@ The interface is acceptable when:
 
 ## 16. Open Design Items
 
-Item| Status Final screen layouts and wireframes| PROVISIONAL Final menu artwork and animations| PROVISIONAL Detailed mobile interaction design| PROVISIONAL Custom Chess configuration limits| NOT DESIGNED Sandbox feature boundaries| PROVISIONAL Multiplayer interface details| NOT DESIGNED Ranked matchmaking rules| NOT DESIGNED Challenge mode structure| NOT DESIGNED Final control mappings| PROVISIONAL
+| Item | Status |
+|---|---|
+| Final screen layouts and wireframes | PROVISIONAL |
+| Final menu artwork and animations | PROVISIONAL |
+| Detailed mobile interaction design | PROVISIONAL |
+| Custom Chess configuration limits | NOT DESIGNED |
+| Sandbox feature boundaries | PROVISIONAL |
+| Multiplayer interface details | NOT DESIGNED |
+| Ranked matchmaking rules | NOT DESIGNED |
+| Challenge mode structure | NOT DESIGNED |
+| Final control mappings | PROVISIONAL |
 
 ---
 
