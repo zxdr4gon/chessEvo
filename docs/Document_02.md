@@ -107,7 +107,15 @@ They must not simply outperform every other piece.
 
 Every piece receives one or more strategic classifications.
 
-Classification| Purpose Attacker| Threatens and captures enemy pieces Defender| Protects important positions or allied pieces Mobility| Provides unusual movement and positioning Support| Improves the effectiveness of allied pieces Control| Restricts enemy movement or board access Disruptor| Interferes with enemy plans and formations Hybrid| Combines multiple strategic functions
+| Classification | Purpose |
+|---|---|
+| Attacker | Threatens and captures enemy pieces |
+| Defender | Protects important positions or allied pieces |
+| Mobility | Provides unusual movement and positioning |
+| Support | Improves the effectiveness of allied pieces |
+| Control | Restricts enemy movement or board access |
+| Disruptor | Interferes with enemy plans and formations |
+| Hybrid | Combines multiple strategic functions |
 
 These classifications help players understand army composition.
 
@@ -117,7 +125,13 @@ They also allow the AI to evaluate different types of armies.
 
 Five rarity levels are used.
 
-Rarity| Identity| Availability Common| Straightforward and reliable| Frequent Uncommon| Specialized mechanics| Moderate Rare| Distinctive abilities| Limited Epic| Complex and powerful combinations| Uncommon Legendary| Unique strategic identity| Very limited
+| Rarity | Identity | Availability |
+|---|---|---|
+| Common | Straightforward and reliable | Frequent |
+| Uncommon | Specialized mechanics | Moderate |
+| Rare | Distinctive abilities | Limited |
+| Epic | Complex and powerful combinations | Uncommon |
+| Legendary | Unique strategic identity | Very limited |
 
 5.1 Rarity Principles
 
@@ -153,9 +167,27 @@ Every piece must have a structured definition.
 
 Required fields
 
-Field| Description ID| Unique permanent identifier Name| Piece name Description| Player-facing explanation Category| Traditional, Original, Legendary Rarity| Common through Legendary Classifications| Strategic roles Movement| Movement definition Capture| Capture behavior
+| Field | Description |
+|---|---|
+| ID | Unique permanent identifier |
+| Name | Piece name |
+| Description | Player-facing explanation |
+| Category | Traditional, Original, Legendary |
+| Rarity | Common through Legendary |
+| Classifications | Strategic roles |
+| Movement | Movement definition |
+| Capture | Capture behavior |
 
-Abilities| Associated abilities Evolution paths| Available evolution branches Army limits| Composition restrictions Unlock method| Acquisition requirements Visual reference| Model and visual identity Animation profile| Movement and ability animations Sound profile| Associated audio Balance profile| Strengths, weaknesses, counters
+| Field | Description |
+|---|---|
+| Abilities | Associated abilities |
+| Evolution paths | Available evolution branches |
+| Army limits | Composition restrictions |
+| Unlock method | Acquisition requirements |
+| Visual reference | Model and visual identity |
+| Animation profile | Movement and ability animations |
+| Sound profile | Associated audio |
+| Balance profile | Strengths, weaknesses, counters |
 
 Every individual piece on the board must also have its own runtime identity.
 
@@ -331,7 +363,13 @@ Experience should reward useful participation without encouraging repetitive or 
 
 The initial proposal is a five-level progression system.
 
-Level| Progression 1| Base piece 2| Minor development or stat modifier 3| First evolution choice 4| Additional development 5| Advanced evolution choice
+| Level | Progression |
+|---|---|
+| 1 | Base piece |
+| 2 | Minor development or stat modifier |
+| 3 | First evolution choice |
+| 4 | Additional development |
+| 5 | Advanced evolution choice |
 
 This is a proposed framework, not a finalized numerical balance system.
 
