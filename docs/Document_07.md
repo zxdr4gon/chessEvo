@@ -50,7 +50,20 @@ structured data wherever practical.
 
 The following is the recommended starting stack.
 
-Component| Technology| Status Frontend| React + TypeScript| Recommended 3D engine| Babylon.js| PROVISIONAL Styling| CSS / modern component styling| Recommended Chess rules engine| Custom TypeScript| Required AI| Custom TypeScript AI| Required 3D modeling| Blender| Recommended 3D asset format| GLB / glTF| Recommended Database| Supabase / PostgreSQL| Planned Authentication| Supabase Auth| Planned Hosting| Vercel| Recommended Version control| GitHub| Required Background calculations| Web Workers| Recommended
+| Component | Technology | Status |
+|---|---|---|
+| Frontend | React + TypeScript | Recommended |
+| 3D engine | Babylon.js | PROVISIONAL |
+| Styling | CSS / modern component styling | Recommended |
+| Chess rules engine | Custom TypeScript | Required |
+| AI | Custom TypeScript AI | Required |
+| 3D modeling | Blender | Recommended |
+| 3D asset format | GLB / glTF | Recommended |
+| Database | Supabase / PostgreSQL | Planned |
+| Authentication | Supabase Auth | Planned |
+| Hosting | Vercel | Recommended |
+| Version control | GitHub | Required |
+| Background calculations | Web Workers | Recommended |
 
 3.1 Why Babylon.js?
 
