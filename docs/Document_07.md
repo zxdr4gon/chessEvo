@@ -29,22 +29,22 @@ The objective is to create a maintainable browser-based game that can grow from 
 
 The project must follow these principles:
 
-## 1. Modularity: Major systems should operate independently.
+1. Modularity: Major systems should operate independently.
 
-## 2. Single source of truth: Game rules and state must not be duplicated across systems.
+2. Single source of truth: Game rules and state must not be duplicated across systems.
 
 ## 3. Data-driven design: Pieces, abilities, encounters, and regions should be defined through
 structured data wherever practical.
 
-## 4. Performance: Rendering and AI calculations must not unnecessarily block one another.
+4. Performance: Rendering and AI calculations must not unnecessarily block one another.
 
-## 5. Scalability: The architecture must support future features without requiring a complete rewrite.
+5. Scalability: The architecture must support future features without requiring a complete rewrite.
 
-## 6. Security: Clients must not be trusted with authoritative multiplayer decisions.
+6. Security: Clients must not be trusted with authoritative multiplayer decisions.
 
-## 7. Simplicity: Do not introduce infrastructure before the game needs it.
+7. Simplicity: Do not introduce infrastructure before the game needs it.
 
-## 8. Testability: Core systems must be testable independently of the 3D interface.
+8. Testability: Core systems must be testable independently of the 3D interface.
 
 ## 3. Recommended Technology Stack
 
@@ -269,17 +269,17 @@ The rules engine interprets these definitions.
 
 Adding a new piece should generally involve:
 
-## 1. Creating its structured definition.
+1. Creating its structured definition.
 
-## 2. Defining its movement and abilities.
+2. Defining its movement and abilities.
 
-## 3. Connecting its visual assets.
+3. Connecting its visual assets.
 
-## 4. Adding automated tests.
+4. Adding automated tests.
 
-## 5. Testing AI behavior.
+5. Testing AI behavior.
 
-## 6. Balancing it through configuration.
+6. Balancing it through configuration.
 
 Adding ordinary new content should not require rewriting the frontend, renderer, or entire AI system.
 
@@ -544,17 +544,17 @@ Never use production player data for casual development testing.
 
 Recommended workflow:
 
-## 1. Changes are committed to GitHub.
+1. Changes are committed to GitHub.
 
-## 2. Automated checks run.
+2. Automated checks run.
 
-## 3. A preview build is generated.
+3. A preview build is generated.
 
-## 4. The developer reviews the preview.
+4. The developer reviews the preview.
 
-## 5. Approved changes are merged.
+5. Approved changes are merged.
 
-## 6. Production deployment occurs.
+6. Production deployment occurs.
 
 Production deployments should not happen automatically for unreviewed experimental work.
 
@@ -701,29 +701,29 @@ Do not purchase or subscribe to every service at the beginning. Start with free 
 
 The architecture is acceptable when:
 
-## 1. The game can run in a browser.
+1. The game can run in a browser.
 
-## 2. The 3D scene is independent of the rules engine.
+2. The 3D scene is independent of the rules engine.
 
-## 3. Chess legality is controlled by one shared rules engine.
+3. Chess legality is controlled by one shared rules engine.
 
-## 4. AI actions pass through normal validation.
+4. AI actions pass through normal validation.
 
-## 5. Piece and ability definitions are data-driven.
+5. Piece and ability definitions are data-driven.
 
-## 6. Game state is separated from interface state.
+6. Game state is separated from interface state.
 
-## 7. Local saving works reliably.
+7. Local saving works reliably.
 
-## 8. The application can be deployed through a repeatable workflow.
+8. The application can be deployed through a repeatable workflow.
 
-## 9. The architecture can accommodate a backend later.
+9. The architecture can accommodate a backend later.
 
-## 10. Multiplayer can eventually use authoritative server validation.
+10. Multiplayer can eventually use authoritative server validation.
 
-## 11. Core systems can be tested independently.
+11. Core systems can be tested independently.
 
-## 12. The project remains understandable and maintainable.
+12. The project remains understandable and maintainable.
 
 ## 19. Implementation Requirements for Claude
 
