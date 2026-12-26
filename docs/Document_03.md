@@ -410,39 +410,55 @@ Exact reward amounts and repeat-reward rules remain PROVISIONAL.
 
 Claude must:
 
-## 1. Build campaign state separately from regional-run state.
+1. Build campaign state separately from regional-run state.
 
-## 2. Implement the four-region progression structure.
+2. Implement the four-region progression structure.
 
-## 3. Implement branching encounter maps.
+3. Implement branching encounter maps.
 
-## 4. Support all seven encounter categories.
+4. Support all seven encounter categories.
 
-## 5. Implement the three-life regional system.
+5. Implement the three-life regional system.
 
-## 6. Save and restore regional checkpoint snapshots.
+6. Save and restore regional checkpoint snapshots.
 
-## 7. Separate permanent progression from temporary progression.
+7. Separate permanent progression from temporary progression.
 
-## 8. Implement Gold and Essence as distinct currencies.
+8. Implement Gold and Essence as distinct currencies.
 
-## 9. Support army and relic carryover between successfully completed regions.
+9. Support army and relic carryover between successfully completed regions.
 
-## 10. Ensure regional failure restores the correct checkpoint.
+10. Ensure regional failure restores the correct checkpoint.
 
-## 11. Support campaign saving and resuming.
+11. Support campaign saving and resuming.
 
-## 12. Make encounter and reward content data-driven.
+12. Make encounter and reward content data-driven.
 
-## 13. Prevent duplicate permanent rewards.
+13. Prevent duplicate permanent rewards.
 
-## 14. Write automated tests for campaign transitions, failure, rewards, and persistence.
+14. Write automated tests for campaign transitions, failure, rewards, and persistence.
 
 Claude must not invent exact reward amounts, prices, boss abilities, or additional campaign mechanics. Those values must remain configurable until designed.
 
 ## 18. Open Design Items
 
-Item| Status Four-region campaign structure| FINAL 8–10 encounters per region| FINAL Three lives per regional run| FINAL Regional checkpoint system| FINAL Army and relic carryover| FINAL Seven encounter categories| FINAL Two-currency system| FINAL Exact encounter-map generation| PROVISIONAL Exact Gold and Essence rewards| NOT DESIGNED Shop inventory and prices| NOT DESIGNED Exact boss identities and abilities| NOT DESIGNED Challenge encounter catalogue| NOT DESIGNED Recovery service catalogue| PROVISIONAL Repeat-reward balancing| NOT DESIGNED Region-specific enemy rosters| NOT DESIGNED
+| Item | Status |
+|---|---|
+| Four-region campaign structure | FINAL |
+| 8–10 encounters per region | FINAL |
+| Three lives per regional run | FINAL |
+| Regional checkpoint system | FINAL |
+| Army and relic carryover | FINAL |
+| Seven encounter categories | FINAL |
+| Two-currency system | FINAL |
+| Exact encounter-map generation | PROVISIONAL |
+| Exact Gold and Essence rewards | NOT DESIGNED |
+| Shop inventory and prices | NOT DESIGNED |
+| Exact boss identities and abilities | NOT DESIGNED |
+| Challenge encounter catalogue | NOT DESIGNED |
+| Recovery service catalogue | PROVISIONAL |
+| Repeat-reward balancing | NOT DESIGNED |
+| Region-specific enemy rosters | NOT DESIGNED |
 
 ---
 
