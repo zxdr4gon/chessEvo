@@ -749,4 +749,25 @@ If the recommended technology proves unsuitable, Claude must explain the problem
 
 ## 20. Open Design Items
 
-Item| Status React + TypeScript frontend| Recommended Babylon.js rendering engine| PROVISIONAL Custom TypeScript rules engine| FINAL Shared rules engine for AI| FINAL Data-driven piece and ability definitions| FINAL Blender and GLB/glTF asset pipeline| Recommended Supabase backend| PROVISIONAL Vercel hosting| Recommended GitHub version control| FINAL Local save format| NOT DESIGNED Database schema| NOT DESIGNED Multiplayer networking| NOT DESIGNED Exact performance b
+| Item | Status |
+|---|---|
+| React + TypeScript frontend | RECOMMENDED |
+| Babylon.js rendering engine | PROVISIONAL |
+| Custom TypeScript rules engine | FINAL |
+| Shared rules engine for AI | FINAL |
+| Data-driven piece and ability definitions | FINAL |
+| Blender and GLB/glTF asset pipeline | RECOMMENDED |
+| Supabase backend | PROVISIONAL |
+| Vercel hosting | RECOMMENDED |
+| GitHub version control | FINAL |
+| Local save format | NOT DESIGNED |
+| Database schema | NOT DESIGNED |
+| Multiplayer networking | NOT DESIGNED |
+| Exact performance budgets | NOT DESIGNED |
+| Asset delivery and caching strategy | NOT DESIGNED |
+| Automated deployment pipeline details | PROVISIONAL |
+| Analytics and crash reporting | NOT DESIGNED |
+
+---
+
+Document authority: This document governs technical architecture, technology choices, infrastructure, application structure, rendering integration, data flow, persistence, security, and deployment. The core gameplay rules belong in Document 01; piece data belongs in Document 02; campaign state belongs in Document 03; visual production standards belong in Document 05.
