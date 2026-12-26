@@ -175,7 +175,12 @@ Adaptive behavior must be based only on information legitimately available throu
 
 Each region introduces stronger and more specialized opponents.
 
-Region| AI direction Forsaken Kingdom| Basic strategy and recognizable chess tactics Ashen Wilds| Mobility, aggressive formations, and coordinated abilities Hollow Depths| Tactical combinations, control, and complex interactions Obsidian Citadel| Advanced planning, specialized armies, and strong defensive responses
+| Region | AI direction |
+|---|---|
+| Forsaken Kingdom | Basic strategy and recognizable chess tactics |
+| Ashen Wilds | Mobility, aggressive formations, and coordinated abilities |
+| Hollow Depths | Tactical combinations, control, and complex interactions |
+| Obsidian Citadel | Advanced planning, specialized armies, and strong defensive responses |
 
 Difficulty should increase through a combination of:
 
