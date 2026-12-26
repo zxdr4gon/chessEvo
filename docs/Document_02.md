@@ -830,4 +830,69 @@ A player should be able to understand:
 
 Visual effects must never obscure important board information.
 
-16.
+## 16. Balance and Testing Requirements
+
+The piece system must be balanced through repeated playtesting rather than rarity labels or theoretical power estimates alone.
+
+Testing must cover:
+
+- Movement legality and edge cases for every piece.
+- Interactions between movement, captures, abilities, and king safety.
+- Strengths and weaknesses across different board positions.
+- Performance in different army compositions.
+- Interactions with relics, status effects, and evolutions.
+- Whether counterplay is understandable and realistically available.
+- Whether a piece becomes mandatory or dominates a strategic role.
+- Whether visual and animation cues communicate gameplay state clearly.
+
+Balance principles:
+
+- Evaluate pieces in the context of the full army, not only in isolated duels.
+- Test both player-controlled and AI-controlled use.
+- Include unusual positions and adversarial edge cases.
+- Prefer adjusting structured values and rules over adding one-off exceptions.
+- Record major balance changes and the reason for each change.
+
+Exact numerical balance values remain PROVISIONAL until supported by prototype testing.
+
+## 17. Implementation Requirements for Claude
+
+Claude must:
+
+1. Keep piece definitions data-driven and separate from rendering code.
+2. Use the shared rules engine defined in Document 01.
+3. Define movement, capture behavior, abilities, and restrictions explicitly.
+4. Ensure every ability has a clear activation type: passive, triggered, or active.
+5. Define action costs, targets, range, duration, cooldowns, and usage limits before implementation.
+6. Validate every ability against king safety and the encounter's active rules.
+7. Keep rarity, acquisition, army limits, and evolution rules configurable.
+8. Avoid implementing placeholder movement or ability behavior as if it were final.
+9. Add automated tests for every new piece, ability, and evolution.
+10. Keep visual assets separate from gameplay definitions.
+11. Never invent missing piece rules, rarity caps, prices, or evolution branches.
+12. Report balance concerns and propose options when a design creates dominant strategies or unclear counterplay.
+
+## 18. Open Design Items
+
+| Item | Status |
+|---|---|
+| Five-rarity structure | FINAL |
+| Standard campaign army limit of 16 pieces | FINAL |
+| Mandatory King in standard campaign | FINAL |
+| Initial roster of 12 original piece concepts | FINAL as concepts; not balance-final |
+| Exact rarity-based army quantity limits | NOT DESIGNED |
+| Final movement definitions for original pieces | NOT DESIGNED |
+| Final ability definitions and values | NOT DESIGNED |
+| Dragon and Archon signature mechanics | NOT DESIGNED |
+| Exact piece experience and level thresholds | NOT DESIGNED |
+| Evolution branches and prerequisites | NOT DESIGNED |
+| Relic catalogue and stacking rules | NOT DESIGNED |
+| Piece acquisition rates and permanent unlock costs | NOT DESIGNED |
+| Special-encounter army-size exceptions | PROVISIONAL |
+| Detailed visual models and animation specifications | PROVISIONAL |
+
+Standard campaign army size is capped at 16 pieces. A special encounter may explicitly define a different limit, but no general expansion rule is implied. Such exceptions must be documented in the encounter data and must not silently change the standard campaign cap.
+
+---
+
+Document authority: This document governs piece definitions, rarity, acquisition, army composition, experience, evolution, upgrades, and relics. Chess legality and action resolution belong in Document 01; campaign carryover and rewards belong in Document 03; visual production requirements belong in Document 05.
