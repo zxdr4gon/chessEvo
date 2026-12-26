@@ -31,23 +31,23 @@ Chess: Evolution is an ambitious project. Development must be structured to avoi
 
 Core principles:
 
-## 1. Build working systems before expanding them.
+1. Build working systems before expanding them.
 
-## 2. Prioritize gameplay over content quantity.
+2. Prioritize gameplay over content quantity.
 
-## 3. Establish the rules engine before complex abilities.
+3. Establish the rules engine before complex abilities.
 
-## 4. Validate the 3D visual direction early.
+4. Validate the 3D visual direction early.
 
-## 5. Test every major system.
+5. Test every major system.
 
-## 6. Keep all approved design documents synchronized.
+6. Keep all approved design documents synchronized.
 
-## 7. Do not implement future features prematurely.
+7. Do not implement future features prematurely.
 
-## 8. Prefer small, reviewable development milestones.
+8. Prefer small, reviewable development milestones.
 
-## 9. Never sacrifice core quality just to move faster.
+9. Never sacrifice core quality just to move faster.
 
 A smaller polished game is preferable to a large unfinished one.
 
@@ -328,21 +328,21 @@ Development should be divided into small milestones rather than asking Claude to
 
 Each milestone must have:
 
-## 1. A clear objective.
+1. A clear objective.
 
-## 2. A limited scope.
+2. A limited scope.
 
-## 3. Defined files and systems affected.
+3. Defined files and systems affected.
 
-## 4. Acceptance criteria.
+4. Acceptance criteria.
 
-## 5. Automated tests.
+5. Automated tests.
 
-## 6. A working preview.
+6. A working preview.
 
-## 7. A summary of changes.
+7. A summary of changes.
 
-## 8. Known issues and remaining work.
+8. Known issues and remaining work.
 
 Do not move to the next major milestone until the current one is reviewed.
 
@@ -580,21 +580,21 @@ Not every feature should be developed simultaneously.
 
 Priority order:
 
-## 1. Functional traditional chess.
+1. Functional traditional chess.
 
-## 2. High-quality 3D presentation.
+2. High-quality 3D presentation.
 
-## 3. Custom piece and ability engine.
+3. Custom piece and ability engine.
 
-## 4. Core roguelike campaign.
+4. Core roguelike campaign.
 
-## 5. Original content and regions.
+5. Original content and regions.
 
-## 6. Progression and polish.
+6. Progression and polish.
 
-## 7. Sandbox and custom chess.
+7. Sandbox and custom chess.
 
-## 8. Multiplayer.
+8. Multiplayer.
 
 Future features must not destabilize completed core systems.
 
