@@ -570,7 +570,18 @@ Some weeks may require less, while major testing and review periods may require 
 
 ## 8. Risk Register
 
-Risk| Impact| Mitigation Low-quality 3D assets| High| Establish art direction and review models early Incorrect chess rules| Critical| Extensive automated rules testing Complex ability interactions| High| Centralized resolution system and integration tests Weak AI| High| Incremental AI testing and evaluation Mobile performance| High| Test early and provide graphics settings Scope creep| High| Follow milestones and defer future modes Multiplayer complexity| High| Implement only after single-player stability Backend costs| Medium| Start locally and use free tiers where practical Save corruption| Critical| Versioned saves and recovery testing Inconsistent visual design| High| Follow the Art & Audio Bible
+| Risk | Impact | Mitigation |
+|---|---|---|
+| Low-quality 3D assets | High | Establish art direction and review models early |
+| Incorrect chess rules | Critical | Extensive automated rules testing |
+| Complex ability interactions | High | Centralized resolution system and integration tests |
+| Weak AI | High | Incremental AI testing and evaluation |
+| Mobile performance | High | Test early and provide graphics settings |
+| Scope creep | High | Follow milestones and defer future modes |
+| Multiplayer complexity | High | Implement only after single-player stability |
+| Backend costs | Medium | Start locally and use free tiers where practical |
+| Save corruption | Critical | Versioned saves and recovery testing |
+| Inconsistent visual design | High | Follow the Art & Audio Bible |
 
 ## 9. Scope Control
 
