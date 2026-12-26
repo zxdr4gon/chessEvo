@@ -33,19 +33,19 @@ New mechanics should expand strategic possibilities without making the game unpr
 
 The following principles apply:
 
-## 1. Every piece must have explicitly defined movement and capture behavior.
+1. Every piece must have explicitly defined movement and capture behavior.
 
-## 2. Every move must be validated before it changes the game state.
+2. Every move must be validated before it changes the game state.
 
-## 3. A player's King cannot be left in check after their turn.
+3. A player's King cannot be left in check after their turn.
 
-## 4. Abilities cannot silently bypass fundamental king-safety rules.
+4. Abilities cannot silently bypass fundamental king-safety rules.
 
-## 5. Both players and AI opponents operate under the same rules.
+5. Both players and AI opponents operate under the same rules.
 
-## 6. Special encounter rules must be explicitly defined.
+6. Special encounter rules must be explicitly defined.
 
-## 7. Every ability must have predictable timing and clearly defined interactions.
+7. Every ability must have predictable timing and clearly defined interactions.
 
 Default rule: Traditional chess rules apply unless a specific game mechanic explicitly modifies them.
 
@@ -106,25 +106,25 @@ The engine must distinguish between a piece's underlying type and its individual
 
 The default turn structure is:
 
-## 1. Start-of-turn effects resolve.
+1. Start-of-turn effects resolve.
 
-## 2. The player receives their available action.
+2. The player receives their available action.
 
-## 3. The player selects a legal move or permitted active ability.
+3. The player selects a legal move or permitted active ability.
 
-## 4. The engine validates the action.
+4. The engine validates the action.
 
-## 5. The action executes.
+5. The action executes.
 
-## 6. Movement and capture effects resolve.
+6. Movement and capture effects resolve.
 
-## 7. Triggered abilities activate.
+7. Triggered abilities activate.
 
-## 8. End-of-turn effects resolve.
+8. End-of-turn effects resolve.
 
-## 9. The engine checks for checkmate, stalemate, and other ending conditions.
+9. The engine checks for checkmate, stalemate, and other ending conditions.
 
-## 10. The turn passes to the opponent if the match continues.
+10. The turn passes to the opponent if the match continues.
 
 4.2 Action Economy
 
@@ -391,21 +391,21 @@ Potential categories include:
 
 Every status effect must define:
 
-## 1. Its source.
+1. Its source.
 
-## 2. Its target.
+2. Its target.
 
-## 3. Its activation conditions.
+3. Its activation conditions.
 
-## 4. Its duration.
+4. Its duration.
 
-## 5. Its stacking behavior.
+5. Its stacking behavior.
 
-## 6. Its expiration conditions.
+6. Its expiration conditions.
 
-## 7. Whether it can be removed or resisted.
+7. Whether it can be removed or resisted.
 
-## 8. Its interaction with other effects.
+8. Its interaction with other effects.
 
 The initial status-effect catalogue will be defined separately.
 
@@ -425,17 +425,17 @@ The engine needs a centralized resolution system.
 
 Required resolution principles
 
-## 1. Fundamental legality is checked.
+1. Fundamental legality is checked.
 
-## 2. Valid actions are selected.
+2. Valid actions are selected.
 
-## 3. Action effects are applied in a defined order.
+3. Action effects are applied in a defined order.
 
-## 4. Triggered effects resolve according to priority.
+4. Triggered effects resolve according to priority.
 
-## 5. Resulting positions are validated.
+5. Resulting positions are validated.
 
-## 6. Invalid results are rejected or handled by the explicitly defined ability rule.
+6. Invalid results are rejected or handled by the explicitly defined ability rule.
 
 Each ability must declare its priority or resolution category where conflicts are possible.
 
@@ -522,29 +522,29 @@ The same rules engine should power:
 
 Required conceptual modules
 
-## 1. Board State Manager.
+1. Board State Manager.
 
-## 2. Piece Definition Registry.
+2. Piece Definition Registry.
 
-## 3. Movement Generator.
+3. Movement Generator.
 
-## 4. Capture Validator.
+4. Capture Validator.
 
-## 5. King Safety Validator.
+5. King Safety Validator.
 
-## 6. Ability Manager.
+6. Ability Manager.
 
-## 7. Status Effect Manager.
+7. Status Effect Manager.
 
-## 8. Turn Manager.
+8. Turn Manager.
 
-## 9. Action Resolution System.
+9. Action Resolution System.
 
-## 10. Match Outcome Evaluator.
+10. Match Outcome Evaluator.
 
-## 11. Encounter Rule Modifier System.
+11. Encounter Rule Modifier System.
 
-## 12. Replay and Event History Manager.
+12. Replay and Event History Manager.
 
 These are logical responsibilities, not necessarily separate software packages.
 
@@ -601,31 +601,37 @@ The engine should also be tested against known traditional chess positions and p
 
 Claude must follow these requirements:
 
-## 1. Never mix rendering code with core chess rules.
+1. Never mix rendering code with core chess rules.
 
-## 2. Never allow the UI to independently determine legal moves.
+2. Never allow the UI to independently determine legal moves.
 
-## 3. Never allow the AI to bypass move validation.
+3. Never allow the AI to bypass move validation.
 
-## 4. Never hardcode custom piece behavior throughout the engine.
+4. Never hardcode custom piece behavior throughout the engine.
 
-## 5. Use structured piece and ability definitions.
+5. Use structured piece and ability definitions.
 
-## 6. Make rule resolution deterministic.
+6. Make rule resolution deterministic.
 
-## 7. Add automated tests alongside every major mechanic.
+7. Add automated tests alongside every major mechanic.
 
-## 8. Document any necessary deviations from traditional chess.
+8. Document any necessary deviations from traditional chess.
 
-## 9. Do not silently invent missing gameplay rules.
+9. Do not silently invent missing gameplay rules.
 
-## 10. Preserve backward compatibility when expanding the piece system.
+10. Preserve backward compatibility when expanding the piece system.
 
 ## 16. Open Design Items
 
 The following details still require dedicated design and playtesting.
 
-Item| Status Exact active ability action economy| PROVISIONAL Ability resolution priority hierarchy| NOT DESIGNED Full status-effect catalogue| NOT DESIGNED Custom movement schema| PROVISIONAL Alternative promotion pool| PROVISIONAL
+| Item | Status |
+|---|---|
+| Exact active ability action economy | PROVISIONAL |
+| Ability resolution priority hierarchy | NOT DESIGNED |
+| Full status-effect catalogue | NOT DESIGNED |
+| Custom movement schema | PROVISIONAL |
+| Alternative promotion pool | PROVISIONAL |
 
 Special boss rule exceptions| NOT DESIGNED Custom board dimensions and topology| NOT DESIGNED Full draw-condition configuration| PROVISIONAL Exact multiplayer timing and synchronization| NOT DESIGNED
 
