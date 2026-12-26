@@ -71,7 +71,16 @@ Accent colors
 
 Usage
 
-Color family| Intended use Black and charcoal| Backgrounds, shadows, dark materials Stone grey| Boards, architecture, neutral surfaces Silver and steel| Armor, weapons, metallic details Violet| Arcane magic and mysterious effects Blue| Defensive and magical effects Crimson| Aggressive and dangerous effects Gold| Rare items, legendary rewards, important UI Emerald| Nature magic and Ashen Wilds identity
+| Color family | Intended use |
+|---|---|
+| Black and charcoal | Backgrounds, shadows, dark materials |
+| Stone grey | Boards, architecture, neutral surfaces |
+| Silver and steel | Armor, weapons, metallic details |
+| Violet | Arcane magic and mysterious effects |
+| Blue | Defensive and magical effects |
+| Crimson | Aggressive and dangerous effects |
+| Gold | Rare items, legendary rewards, important UI |
+| Emerald | Nature magic and Ashen Wilds identity |
 
 Colors must communicate gameplay information consistently.
 
