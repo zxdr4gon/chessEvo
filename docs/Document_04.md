@@ -26,15 +26,15 @@ The goal is to create opponents that feel intelligent, distinct, and fair.
 
 The AI should follow five principles:
 
-## 1. Fairness: AI opponents follow exactly the same game rules as players.
+1. Fairness: AI opponents follow exactly the same game rules as players.
 
-## 2. Competence: Higher difficulties make stronger strategic decisions.
+2. Competence: Higher difficulties make stronger strategic decisions.
 
-## 3. Personality: Different opponents have recognizable strategic preferences.
+3. Personality: Different opponents have recognizable strategic preferences.
 
-## 4. Transparency: The player should be able to understand important AI decisions.
+4. Transparency: The player should be able to understand important AI decisions.
 
-## 5. Consistency: AI decisions must be reproducible when given the same state and configuration.
+5. Consistency: AI decisions must be reproducible when given the same state and configuration.
 
 The AI must never:
 
@@ -325,15 +325,15 @@ For example:
 
 Adaptation must follow these restrictions:
 
-## 1. Only visible match information may be used.
+1. Only visible match information may be used.
 
-## 2. The AI cannot access the player's future actions.
+2. The AI cannot access the player's future actions.
 
-## 3. The AI cannot inspect private player data.
+3. The AI cannot inspect private player data.
 
-## 4. Adaptation must not secretly change the configured difficulty.
+4. Adaptation must not secretly change the configured difficulty.
 
-## 5. Adaptation cannot override the rules engine.
+5. Adaptation cannot override the rules engine.
 
 The player should face an opponent that responds intelligently, not one that secretly receives advantages.
 
@@ -435,35 +435,50 @@ Performance Tests
 
 Claude must:
 
-## 1. Build the AI as a separate system from the rendering layer.
+1. Build the AI as a separate system from the rendering layer.
 
-## 2. Use the shared rules engine for legal action generation and validation.
+2. Use the shared rules engine for legal action generation and validation.
 
-## 3. Support configurable difficulty levels.
+3. Support configurable difficulty levels.
 
-## 4. Support independent personality configurations.
+4. Support independent personality configurations.
 
-## 5. Support boss-specific AI profiles.
+5. Support boss-specific AI profiles.
 
-## 6. Evaluate custom pieces and abilities through structured definitions.
+6. Evaluate custom pieces and abilities through structured definitions.
 
-## 7. Implement adaptive behavior using only visible match information.
+7. Implement adaptive behavior using only visible match information.
 
-## 8. Avoid unfair hidden advantages.
+8. Avoid unfair hidden advantages.
 
-## 9. Keep AI computation from blocking the main interface.
+9. Keep AI computation from blocking the main interface.
 
-## 10. Make important AI parameters configurable.
+10. Make important AI parameters configurable.
 
-## 11. Build automated tests for legality, strategy, personality, and performance.
+11. Build automated tests for legality, strategy, personality, and performance.
 
-## 12. Keep the architecture extensible for future AI improvements.
+12. Keep the architecture extensible for future AI improvements.
 
 Claude must not invent boss abilities, hidden-information mechanics, or additional AI advantages.
 
 ## 15. Open Design Items
 
-Item| Status Five difficulty levels| FINAL Separate difficulty and personality| FINAL Five initial personalities| FINAL Four-region AI progression| FINAL Boss-specific AI profiles| FINAL Shared rules engine integration| FINAL Adaptive AI fairness restrictions| FINAL Exact search algorithm| PROVISIONAL Search depth and time budgets| NOT DESIGNED Evaluation weights| NOT DESIGNED Exact boss AI profiles| NOT DESIGNED AI explanation system| PROVISIONAL Replay analysis features| PROVISIONAL AI performance targets| NOT DESIGNED
+| Item | Status |
+|---|---|
+| Five difficulty levels | FINAL |
+| Separate difficulty and personality | FINAL |
+| Five initial personalities | FINAL |
+| Four-region AI progression | FINAL |
+| Boss-specific AI profiles | FINAL |
+| Shared rules engine integration | FINAL |
+| Adaptive AI fairness restrictions | FINAL |
+| Exact search algorithm | PROVISIONAL |
+| Search depth and time budgets | NOT DESIGNED |
+| Evaluation weights | NOT DESIGNED |
+| Exact boss AI profiles | NOT DESIGNED |
+| AI explanation system | PROVISIONAL |
+| Replay analysis features | PROVISIONAL |
+| AI performance targets | NOT DESIGNED |
 
 ---
 
